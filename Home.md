@@ -19,9 +19,9 @@ CSP (Composable Stream Processing) is a library for high-performance real-time e
 
 ## Get Started
 
-- [Install CSP](get-started/Installation.md) and [write your first CSP program](get-started/First-Steps)
-- Learn more about [nodes](concepts/CSP-Node), [graphs](concepts/CSP-Graph), and [execution modes](concepts/Execution-Modes)
-- Learn to extend CSP with [adapters](concepts/Adapters)
+- [Install CSP](First-Steps)
+- Learn more about [nodes](Execution-Modes)
+- Learn to extend CSP with [adapters](Adapters)
 
 <!-- - Check out the [examples](Examples) for various CSP features and use cases -->
 
@@ -30,8 +30,8 @@ CSP (Composable Stream Processing) is a library for high-performance real-time e
 
 ## Community
 
-- [Contribute](dev-guides/Contribute) to CSP and help improve the project
-- Read about future plans in the [project roadmap](dev-guides/Roadmap)
+- [Contribute](Contribute) to CSP and help improve the project
+- Read about future plans in the [project roadmap](Roadmap)
 
 ## License
 
