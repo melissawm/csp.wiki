@@ -9,7 +9,7 @@ CSP (Composable Stream Processing) is a library for high-performance real-time e
 ## Key Features
 
 - **Powerful C++ Engine:** Execute the graph using CSP's C++ Graph Processing Engine
-- **Simulation (i.e., offline or historical) mode:** Test workflows on historical data and quickly move to real-time data in deployment
+- **Simulation (i.e., offline) mode:** Test workflows on historical data and quickly move to real-time data in deployment
 - **Infrastructure-agnostic:** Connect to any data format or storage database, using built-in (Parquet, Kafka, etc.) or custom adapters
 - **Highly-customizable:** Write your own input and output adapters for any data/storage formats, and real-time adapters for specific workflows
 - **PyData interoperability:** Use your favorite libraries from the Scientific Python Ecosystem for numerical and statistical computations
@@ -19,8 +19,8 @@ CSP (Composable Stream Processing) is a library for high-performance real-time e
 
 ## Get Started
 
-- [Install CSP](First-Steps)
-- Learn more about [nodes](Execution-Modes)
+- [Install CSP](Installation) and [write your first CSP program](First-Steps)
+- Learn more about [nodes](CSP-Node), [graphs](CSP-Graph), and [execution modes](Execution-Modes)
 - Learn to extend CSP with [adapters](Adapters)
 
 <!-- - Check out the [examples](Examples) for various CSP features and use cases -->
